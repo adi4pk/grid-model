@@ -1,0 +1,112 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+.main-container{
+    width: 100vw;
+    
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 350px);
+    margin: 0 auto;
+    /* gap: 20px; */
+    background-color: #fbf7ec;
+
+}
+
+.item1, .item2{
+    width: 50%;
+    /* grid-row: span 2; */
+}
+
+.basic-info{
+    /* border: 2px solid black; */
+    /* height: 50vh; */
+    justify-self: end;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: space-evenly; */
+
+    display: grid;
+    /* grid-template-rows: 40px 300px 100px 100px; */
+    grid-template-rows: 1fr 2fr 2fr 2fr;
+    padding-right: 40px;
+
+}
+
+
+.basic-title{
+    grid-row: 1;
+    grid-column: 1/4;
+}
+
+.name-div{
+    grid-row: 2;
+    grid-column: 1/4;
+}
+
+.email-div{
+    grid-row: 3;
+    grid-column: 1/4;
+}
+
+.jobrole-div{
+    grid-row: 4;
+    grid-column: 1/4;
+}
+
+
+
+.field{
+    height: 45px;
+}
+
+
+.t-shirt-info{
+    /* border: 2px solid red; */
+    /* justify-self: start; */
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 10% 15% 65% 10%;
+    /* grid-template-columns: 1fr 1fr 1fr 1fr; */
+    grid-template-rows: 1fr 2fr 2fr 2fr;
+
+}
+
+.t-shirt-title{
+    grid-column: 2/4;
+    grid-row: 1;
+}
+
+.size-div{
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.design-div{
+    grid-column: 3;
+    grid-row: 2;
+}
+
+.color-div{
+    grid-column: 2/4;
+    grid-row: 3;
+}
+
+.otherjob-div{
+    grid-column: 1/4;
+    grid-row: 4;
+}
+
+
+.infoitem{
+    display: flex;
+    flex-direction: column;
+    /* width: 100%; */
+}
+
+.tshirtitem{
+    display: flex;
+    flex-direction: column;
+}
